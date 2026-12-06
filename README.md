@@ -25,3 +25,10 @@ Windows 10/11 (64비트 x64)용 특수문자 자동 복사 프로그램입니다
 
 ## 소스 빌드
 Go 1.23 이상에서 source 폴더로 이동 후 `go build -trimpath -ldflags="-s -w -H windowsgui" -o 231_special_character.exe .` 를 실행합니다. 원본 배포 ZIP의 `resource_windows_amd64.syso`는 아이콘 및 버전 리소스 포함 빌드에 필요합니다.
+
+## 추가 제공 실행 파일
+- 파일명: `231 특수문자.exe` (사용자 제공 별도 실행 파일, 23,040 bytes)
+- 형식: Windows PE32 / .NET
+- SHA-256: `22d53f11d887ebe426634949c4b887f9f86fce0ed43fd2c68663176f1ca3d1de`
+- 기존 v1.1 EXE와 별도 파일입니다. 실제 실행 및 기능 동일성은 검증하지 않았습니다.
+- Releases 첨부 예정 파일이며, 실제 다운로드 가능 여부는 Releases에서 확인하세요.
