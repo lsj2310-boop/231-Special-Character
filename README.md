@@ -32,3 +32,14 @@ Go 1.23 이상에서 source 폴더로 이동 후 `go build -trimpath -ldflags="-
 - SHA-256: `22d53f11d887ebe426634949c4b887f9f86fce0ed43fd2c68663176f1ca3d1de`
 - 기존 v1.1 EXE와 별도 파일입니다. 실제 실행 및 기능 동일성은 검증하지 않았습니다.
 - Releases 첨부 예정 파일이며, 실제 다운로드 가능 여부는 Releases에서 확인하세요.
+
+## ZIP 배포 패키지 (추가)
+EXE 직접 다운로드가 어려운 환경을 위해 일반 ZIP 배포 패키지를 준비했습니다. 조직의 보안 정책을 준수하여 사용하세요.
+
+| 파일명 | 구성 | 크기 | SHA-256 |
+|---|---|---:|---|
+| `231_special_character_v1.1_bundle.zip` | V1.1 무설치 EXE + 사용자 제공 `231 특수문자.exe` | 706552 bytes | `c0c968a8b084a027330a70ae1981e89fcb7954ff3d355eb877f27026dfdf9d94` |
+| `231_special_character_additional.zip` | 사용자 제공 `231 특수문자.exe` | 15984 bytes | `28c25d2716a01a576d7ab13fe2a9fa38a0aec64532d33adf7ec319df3daef110` |
+| `231_special_character_v1.1.zip` | V1.1 EXE, 소스, 리소스, 사용설명서 | — | — |
+
+압축 무결성 검사 완료, 암호 없음. 위 파일명은 배포 예정 목록이며 실제 ZIP 바이너리의 Releases 업로드는 아직 완료되지 않았습니다. [Releases](https://github.com/lsj2310-boop/231-Special-Character/releases)에서 등록 여부를 확인하세요.
